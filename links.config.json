@@ -58,6 +58,48 @@
       }
     },
     {
+      "id": "atc-feedback",
+      "url": "https://vats.im/brz/feedback",
+      "icon": "chat",
+      "enabled": true,
+      "title": {
+        "pt-br": "Feedback ATC",
+        "en": "ATC Feedback"
+      },
+      "subtitle": {
+        "pt-br": "Avalie um controlador da divisão",
+        "en": "Rate a division controller"
+      }
+    },
+    {
+      "id": "training-center",
+      "url": "https://treinamento.vatsim.com.br/",
+      "icon": "book",
+      "enabled": true,
+      "title": {
+        "pt-br": "Centro de Treinamento",
+        "en": "Training Center"
+      },
+      "subtitle": {
+        "pt-br": "Cursos e formação de pilotos e ATC",
+        "en": "Pilot and ATC training courses"
+      }
+    },
+    {
+      "id": "vatsim-radar",
+      "url": "https://vatsim-radar.com/",
+      "icon": "radar",
+      "enabled": true,
+      "title": {
+        "pt-br": "VATSIM Radar",
+        "en": "VATSIM Radar"
+      },
+      "subtitle": {
+        "pt-br": "Mapa de tráfego e ATC ao vivo",
+        "en": "Live traffic and ATC map"
+      }
+    },
+    {
       "id": "facebook",
       "url": "https://facebook.com/vatsimbrasil",
       "icon": "facebook",
