@@ -19,7 +19,7 @@
     {
       "id": "discord",
       "url": "https://community.vatsim.net",
-      "icon": "chat",
+      "icon": "discord",
       "featured": false,
       "enabled": true,
       "title": {
@@ -47,6 +47,21 @@
       }
     },
     {
+      "id": "atc-portal",
+      "url": "https://atc.vatsim.com.br/",
+      "icon": "headset",
+      "featured": false,
+      "enabled": true,
+      "title": {
+        "pt-br": "Portal ATC VATSIM Brasil",
+        "en": "VATSIM Brazil ATC Portal"
+      },
+      "subtitle": {
+        "pt-br": "Manuais e procedimentos de controle",
+        "en": "ATC manuals and procedures"
+      }
+    },
+    {
       "id": "facebook",
       "url": "https://facebook.com/vatsimbrasil",
       "icon": "facebook",
@@ -71,6 +86,16 @@
       "label": {
         "pt-br": "YouTube",
         "en": "YouTube"
+      }
+    },
+    {
+      "id": "instagram",
+      "url": "https://www.instagram.com/vatsimbrasil",
+      "icon": "instagram",
+      "enabled": true,
+      "label": {
+        "pt-br": "Instagram",
+        "en": "Instagram"
       }
     },
     {
