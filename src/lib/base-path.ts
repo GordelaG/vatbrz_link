@@ -4,7 +4,7 @@ export const BASE_PATH =
   rawBasePath === "/" ? "" : rawBasePath.replace(/\/+$/, "");
 
 const rawSiteOrigin =
-  process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://chupasseios.github.io";
+  process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://gordelag.github.io";
 
 export const SITE_ORIGIN = rawSiteOrigin.replace(/\/+$/, "");
 
