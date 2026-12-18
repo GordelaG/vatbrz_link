@@ -35,7 +35,6 @@ export interface LinkItemConfig {
   id: string;
   url: LinkHref;
   icon: string;
-  featured?: boolean;
   enabled?: boolean;
   title: LocalizedText;
   subtitle?: LocalizedText;
@@ -59,7 +58,6 @@ export interface ResolvedLink {
   href: string;
   isMailto: boolean;
   icon: LinkIconName;
-  featured: boolean;
   title: string;
   subtitle?: string;
 }
@@ -116,7 +114,6 @@ export function getPrimaryLinks(
       href,
       isMailto: href.startsWith("mailto:"),
       icon: isValidIconName(entry.icon) ? entry.icon : "link",
-      featured: Boolean(entry.featured),
       title,
       subtitle,
     });

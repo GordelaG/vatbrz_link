@@ -56,9 +56,7 @@ export default async function LinksPage({
           {primaryLinks.map((item) => (
             <a
               key={item.id}
-              className={
-                item.featured ? "link-card link-card--featured" : "link-card"
-              }
+              className="link-card"
               href={item.href}
               target={item.isMailto ? undefined : "_blank"}
               rel={item.isMailto ? undefined : "noopener noreferrer"}

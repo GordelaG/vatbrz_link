@@ -32,11 +32,6 @@
           "icon": {
             "$ref": "#/$defs/iconName"
           },
-          "featured": {
-            "type": "boolean",
-            "default": false,
-            "description": "Quando true, destaca o botão em verde VATBRZ (#0ddb6e)."
-          },
           "enabled": {
             "type": "boolean",
             "default": true,

@@ -5,7 +5,6 @@
       "id": "youtube",
       "url": "https://youtube.com/@VATSIMBrasil?sub_confirmation=1",
       "icon": "youtube",
-      "featured": true,
       "enabled": true,
       "title": {
         "pt-br": "YouTube VATSIM Brasil",
@@ -20,7 +19,6 @@
       "id": "discord",
       "url": "https://community.vatsim.net",
       "icon": "discord",
-      "featured": false,
       "enabled": true,
       "title": {
         "pt-br": "Discord VATSIM Brasil",
@@ -35,7 +33,6 @@
       "id": "website",
       "url": "https://vatsim.com.br",
       "icon": "globe",
-      "featured": false,
       "enabled": true,
       "title": {
         "pt-br": "Site VATSIM Brasil",
@@ -50,7 +47,6 @@
       "id": "atc-portal",
       "url": "https://atc.vatsim.com.br/",
       "icon": "headset",
-      "featured": false,
       "enabled": true,
       "title": {
         "pt-br": "Portal ATC VATSIM Brasil",
@@ -65,7 +61,6 @@
       "id": "facebook",
       "url": "https://facebook.com/vatsimbrasil",
       "icon": "facebook",
-      "featured": false,
       "enabled": true,
       "title": {
         "pt-br": "Facebook VATSIM Brasil",

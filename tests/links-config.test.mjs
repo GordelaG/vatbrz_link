@@ -104,7 +104,6 @@ test("getPrimaryLinks filters disabled links, resolves per-language URLs, and fa
         id: "localized",
         url: { "pt-br": "https://vatsim.com.br/pt-br/", en: "https://vatsim.com.br/en/" },
         icon: "unknown-icon",
-        featured: true,
         enabled: true,
         title: { "pt-br": "Portal", en: "Portal EN" },
       },
@@ -131,6 +130,5 @@ test("getPrimaryLinks filters disabled links, resolves per-language URLs, and fa
   assert.equal(pt.length, 1);
   assert.equal(pt[0].href, "https://vatsim.com.br/pt-br/");
   assert.equal(pt[0].icon, "link");
-  assert.equal(pt[0].featured, true);
   assert.equal(en[0].href, "https://vatsim.com.br/en/");
 });

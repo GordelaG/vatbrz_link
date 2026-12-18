@@ -13,7 +13,6 @@ Todos os botões principais e ícones sociais são gerenciados no arquivo [`link
   "id": "youtube",
   "url": "https://youtube.com/@VATSIMBrasil?sub_confirmation=1",
   "icon": "youtube",
-  "featured": true,
   "enabled": true,
   "title": {
     "pt-br": "YouTube VATSIM Brasil",
@@ -35,7 +34,6 @@ Todos os botões principais e ícones sociais são gerenciados no arquivo [`link
   }
   ```
 - **`icon`**: escolha entre `youtube`, `chat`, `discord`, `globe`, `facebook`, `mail`, `x`, `instagram`, `github`, `twitch`, `tiktok`, `whatsapp`, `telegram`, `radar`, `plane`, `calendar`, `book`, `headset`, `star` ou `link`.
-- **`featured`**: quando `true`, exibe o cartão em destaque verde VATBRZ (`#0ddb6e`).
 - **`enabled`**: defina como `false` para ocultar um link temporariamente sem removê-lo.
 - **`subtitle`**: opcional.
 

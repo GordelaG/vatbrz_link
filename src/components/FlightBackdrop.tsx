@@ -1,6 +1,3 @@
-import Image from "next/image";
-import { assetPath } from "@/lib/base-path";
-
 const PLANE_PATH =
   "M22 0C22 1.8 18 2.6 14 2.6L5 2.6L-6 19L-10 19L-4 2.6L-13 2.4L-18 8L-21 8L-18.5 0L-21 -8L-18 -8L-13 -2.4L-4 -2.6L-10 -19L-6 -19L5 -2.6L14 -2.6C18 -2.6 22 -1.8 22 0Z";
 
@@ -246,76 +243,91 @@ function renderAnimatedFlight(flight: AnimatedFlight, key: string) {
 export default function FlightBackdrop() {
   return (
     <>
-      <Image
-        src={assetPath("/assets/home_hero.webp")}
-        alt=""
-        fill
-        priority
-        sizes="100vw"
-        className="bg-photo"
-        aria-hidden="true"
-      />
-      <div className="bg-veil" aria-hidden="true" />
+      <div className="backdrop-fixed" aria-hidden="true">
+        <svg
+          className="bg-svg desk"
+          aria-hidden="true"
+          viewBox="0 0 1440 960"
+          preserveAspectRatio="xMidYMid slice"
+        >
+          <circle cx="1200" cy="420" r="140" fill="none" className="radar-ring" />
+          <circle cx="1200" cy="420" r="260" fill="none" className="radar-ring" />
+          <circle cx="1200" cy="420" r="400" fill="none" className="radar-ring" />
+          <circle cx="1200" cy="420" r="560" fill="none" className="radar-ring" />
+        </svg>
+
+        <div className="planes-moving" aria-hidden="true">
+          <svg
+            className="bg-svg desk"
+            viewBox="0 0 1440 960"
+            preserveAspectRatio="xMidYMid slice"
+          >
+            {DESKTOP_FLIGHTS.map((flight, index) =>
+              renderAnimatedFlight(flight, `desk-${index}`),
+            )}
+          </svg>
+
+          <svg
+            className="bg-svg mob"
+            viewBox="0 0 390 960"
+            preserveAspectRatio="xMidYMid slice"
+          >
+            {MOBILE_FLIGHTS.map((flight, index) =>
+              renderAnimatedFlight(flight, `mob-${index}`),
+            )}
+          </svg>
+        </div>
+
+        <div className="planes-still" aria-hidden="true">
+          <svg
+            className="bg-svg desk"
+            viewBox="0 0 1440 960"
+            preserveAspectRatio="xMidYMid slice"
+          >
+            {STILL_FLIGHTS.map((flight, index) => (
+              <g key={`still-${index}`}>
+                <path
+                  d={flight.d}
+                  fill="none"
+                  style={{ stroke: flight.color }}
+                  strokeWidth="2"
+                  strokeDasharray="2 10"
+                  opacity="0.5"
+                />
+                <g transform={flight.transform}>
+                  <path d={PLANE_PATH} style={{ fill: flight.color }} />
+                </g>
+              </g>
+            ))}
+          </svg>
+        </div>
+      </div>
 
       <svg
-        className="bg-svg desk"
+        className="bottom-bar"
         aria-hidden="true"
-        viewBox="0 0 1440 960"
-        preserveAspectRatio="xMidYMid slice"
+        width="1600"
+        height="27"
+        viewBox="0 0 1600 27"
+        preserveAspectRatio="none"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <circle cx="1200" cy="420" r="140" fill="none" className="radar-ring" />
-        <circle cx="1200" cy="420" r="260" fill="none" className="radar-ring" />
-        <circle cx="1200" cy="420" r="400" fill="none" className="radar-ring" />
-        <circle cx="1200" cy="420" r="560" fill="none" className="radar-ring" />
+        <path d="M1600 0H0V27H1600V0Z" fill="url(#paint0_linear_4826_40)" />
+        <defs>
+          <linearGradient
+            id="paint0_linear_4826_40"
+            x1="0"
+            y1="13.5"
+            x2="1600"
+            y2="13.5"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop stopColor="#10C658" />
+            <stop offset="1" stopColor="#EAC315" />
+          </linearGradient>
+        </defs>
       </svg>
-
-      <div className="planes-moving" aria-hidden="true">
-        <svg
-          className="bg-svg desk"
-          viewBox="0 0 1440 960"
-          preserveAspectRatio="xMidYMid slice"
-        >
-          {DESKTOP_FLIGHTS.map((flight, index) =>
-            renderAnimatedFlight(flight, `desk-${index}`),
-          )}
-        </svg>
-
-        <svg
-          className="bg-svg mob"
-          viewBox="0 0 390 960"
-          preserveAspectRatio="xMidYMid slice"
-        >
-          {MOBILE_FLIGHTS.map((flight, index) =>
-            renderAnimatedFlight(flight, `mob-${index}`),
-          )}
-        </svg>
-      </div>
-
-      <div className="planes-still" aria-hidden="true">
-        <svg
-          className="bg-svg desk"
-          viewBox="0 0 1440 960"
-          preserveAspectRatio="xMidYMid slice"
-        >
-          {STILL_FLIGHTS.map((flight, index) => (
-            <g key={`still-${index}`}>
-              <path
-                d={flight.d}
-                fill="none"
-                style={{ stroke: flight.color }}
-                strokeWidth="2"
-                strokeDasharray="2 10"
-                opacity="0.5"
-              />
-              <g transform={flight.transform}>
-                <path d={PLANE_PATH} style={{ fill: flight.color }} />
-              </g>
-            </g>
-          ))}
-        </svg>
-      </div>
-
-      <div className="bottom-bar" aria-hidden="true" />
     </>
   );
 }
