@@ -112,37 +112,19 @@
         "pt-br": "Novidades e avisos",
         "en": "News and announcements"
       }
-    }
-  ],
-  "socials": [
-    {
-      "id": "youtube",
-      "url": "https://youtube.com/@VATSIMBrasil",
-      "icon": "youtube",
-      "enabled": true,
-      "label": {
-        "pt-br": "YouTube",
-        "en": "YouTube"
-      }
     },
     {
       "id": "instagram",
       "url": "https://www.instagram.com/vatsimbrasil",
       "icon": "instagram",
       "enabled": true,
-      "label": {
-        "pt-br": "Instagram",
-        "en": "Instagram"
-      }
-    },
-    {
-      "id": "email",
-      "url": "mailto:diretor@vatsim.com.br",
-      "icon": "mail",
-      "enabled": true,
-      "label": {
-        "pt-br": "E-mail",
-        "en": "Email"
+      "title": {
+        "pt-br": "Instagram VATSIM Brasil",
+        "en": "VATSIM Brazil Instagram"
+      },
+      "subtitle": {
+        "pt-br": "Fotos, bastidores e eventos",
+        "en": "Photos, highlights and events"
       }
     },
     {
@@ -150,9 +132,27 @@
       "url": "https://x.com/vatsimbrazil",
       "icon": "x",
       "enabled": true,
-      "label": {
-        "pt-br": "X",
-        "en": "X"
+      "title": {
+        "pt-br": "X VATSIM Brasil",
+        "en": "VATSIM Brazil on X"
+      },
+      "subtitle": {
+        "pt-br": "Atualizações e avisos rápidos",
+        "en": "Quick updates and notices"
+      }
+    },
+    {
+      "id": "email",
+      "url": "mailto:diretor@vatsim.com.br",
+      "icon": "mail",
+      "enabled": true,
+      "title": {
+        "pt-br": "E-mail VATSIM Brasil",
+        "en": "Email VATSIM Brazil"
+      },
+      "subtitle": {
+        "pt-br": "diretor@vatsim.com.br",
+        "en": "diretor@vatsim.com.br"
       }
     }
   ]

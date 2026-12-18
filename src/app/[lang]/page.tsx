@@ -5,7 +5,7 @@ import LinkIcon, { ArrowUpRightIcon } from "@/components/LinkIcon";
 import { getDictionary } from "@/getDictionary";
 import { assetPath } from "@/lib/base-path";
 import { normalizeLang } from "@/lib/i18n";
-import { getPrimaryLinks, getSocialLinks } from "@/lib/links";
+import { getPrimaryLinks } from "@/lib/links";
 
 export default async function LinksPage({
   params,
@@ -16,7 +16,6 @@ export default async function LinksPage({
   const lang = normalizeLang(rawLang);
   const dict = await getDictionary(lang);
   const primaryLinks = getPrimaryLinks(lang);
-  const socialLinks = getSocialLinks(lang);
   const otherLang = lang === "pt-br" ? "en" : "pt-br";
 
   return (
@@ -74,28 +73,6 @@ export default async function LinksPage({
             </a>
           ))}
         </nav>
-
-        {socialLinks.length > 0 && (
-          <div
-            className="socials-row"
-            role="navigation"
-            aria-label={dict.nav.socialsAria}
-          >
-            {socialLinks.map((social) => (
-              <a
-                key={social.id}
-                className="social-link"
-                href={social.href}
-                target={social.isMailto ? undefined : "_blank"}
-                rel={social.isMailto ? undefined : "noopener noreferrer"}
-                aria-label={social.label}
-                title={social.label}
-              >
-                <LinkIcon name={social.icon} size={24} />
-              </a>
-            ))}
-          </div>
-        )}
 
         <footer className="links-footer">
           {dict.footer.division}

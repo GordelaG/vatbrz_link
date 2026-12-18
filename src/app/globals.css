@@ -214,7 +214,6 @@ a:hover {
 }
 
 .link-card:focus-visible,
-.social-link:focus-visible,
 .redirect-btn:focus-visible {
   outline: 3px solid #fedf00;
   outline-offset: 3px;
@@ -257,38 +256,6 @@ a:hover {
 
 .link-card:hover .link-arrow {
   transform: translate(2px, -2px);
-}
-
-.socials-row {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 14px;
-}
-
-.social-link {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 48px;
-  height: 48px;
-  border-radius: 999px;
-  border: 1.5px solid var(--line);
-  background: var(--card);
-  color: var(--fg);
-  backdrop-filter: blur(12px);
-  box-shadow: var(--shadow);
-  text-decoration: none;
-  transition:
-    transform 0.16s ease,
-    border-color 0.16s ease,
-    color 0.16s ease;
-}
-
-.social-link:hover {
-  transform: translateY(-2px);
-  border-color: var(--accent);
-  color: var(--accent);
 }
 
 .links-footer {
@@ -405,7 +372,6 @@ a:hover {
 
   .link-card,
   .link-arrow,
-  .social-link,
   .lang-toggle,
   .redirect-btn,
   .redirect-fallback {

@@ -1,9 +1,9 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "VATBRZ Links Configuration",
-  "description": "Configuração dos links principais e redes sociais exibidos na página VATBRZ Links.",
+  "description": "Configuração dos links exibidos na página VATBRZ Links.",
   "type": "object",
-  "required": ["links", "socials"],
+  "required": ["links"],
   "additionalProperties": false,
   "properties": {
     "$schema": {
@@ -41,37 +41,6 @@
             "$ref": "#/$defs/localizedText"
           },
           "subtitle": {
-            "$ref": "#/$defs/localizedText"
-          }
-        }
-      }
-    },
-    "socials": {
-      "type": "array",
-      "description": "Ícones circulares de redes sociais e contato exibidos abaixo dos links.",
-      "items": {
-        "type": "object",
-        "required": ["id", "url", "icon", "label"],
-        "additionalProperties": false,
-        "properties": {
-          "id": {
-            "type": "string",
-            "minLength": 1
-          },
-          "url": {
-            "oneOf": [
-              { "type": "string", "minLength": 1 },
-              { "$ref": "#/$defs/localizedText" }
-            ]
-          },
-          "icon": {
-            "$ref": "#/$defs/iconName"
-          },
-          "enabled": {
-            "type": "boolean",
-            "default": true
-          },
-          "label": {
             "$ref": "#/$defs/localizedText"
           }
         }

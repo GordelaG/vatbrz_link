@@ -40,16 +40,14 @@ const {
   isValidIconName,
   safeHref,
   getPrimaryLinks,
-  getSocialLinks,
 } = exports;
 
 test("ICON_NAMES stays aligned with links.schema.json icon enum", () => {
   assert.deepEqual([...ICON_NAMES], schema.$defs.iconName.enum);
 });
 
-test("links.config.json has valid, unique links and socials for both languages", () => {
+test("links.config.json has valid, unique links for both languages", () => {
   assert.ok(Array.isArray(rawConfig.links) && rawConfig.links.length > 0);
-  assert.ok(Array.isArray(rawConfig.socials));
 
   const linkIds = new Set();
   for (const item of rawConfig.links) {
@@ -66,25 +64,8 @@ test("links.config.json has valid, unique links and socials for both languages",
     }
   }
 
-  const socialIds = new Set();
-  for (const item of rawConfig.socials) {
-    assert.ok(item.id && !socialIds.has(item.id), `Duplicate or empty social id: ${item.id}`);
-    socialIds.add(item.id);
-    assert.ok(isValidIconName(item.icon), `Invalid icon "${item.icon}" on social "${item.id}"`);
-    assert.ok(item.label?.["pt-br"]?.trim(), `Missing pt-br label on social "${item.id}"`);
-    assert.ok(item.label?.en?.trim(), `Missing en label on social "${item.id}"`);
-    if (typeof item.url === "string") {
-      assert.ok(safeHref(item.url), `Invalid URL on social "${item.id}": ${item.url}`);
-    } else {
-      assert.ok(safeHref(item.url?.["pt-br"] ?? ""), `Invalid pt-br URL on social "${item.id}"`);
-      assert.ok(safeHref(item.url?.en ?? ""), `Invalid en URL on social "${item.id}"`);
-    }
-  }
-
   assert.equal(getPrimaryLinks("pt-br").length, rawConfig.links.filter((l) => l.enabled !== false).length);
   assert.equal(getPrimaryLinks("en").length, rawConfig.links.filter((l) => l.enabled !== false).length);
-  assert.equal(getSocialLinks("pt-br").length, rawConfig.socials.filter((s) => s.enabled !== false).length);
-  assert.equal(getSocialLinks("en").length, rawConfig.socials.filter((s) => s.enabled !== false).length);
 });
 
 test("safeHref allows https, http, and mailto while rejecting unsafe protocols", () => {
@@ -122,7 +103,6 @@ test("getPrimaryLinks filters disabled links, resolves per-language URLs, and fa
         title: { "pt-br": "Inseguro", en: "Unsafe" },
       },
     ],
-    socials: [],
   };
 
   const pt = getPrimaryLinks("pt-br", sample);

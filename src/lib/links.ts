@@ -40,17 +40,8 @@ export interface LinkItemConfig {
   subtitle?: LocalizedText;
 }
 
-export interface SocialItemConfig {
-  id: string;
-  url: LinkHref;
-  icon: string;
-  enabled?: boolean;
-  label: LocalizedText;
-}
-
 export interface LinksConfig {
   links: LinkItemConfig[];
-  socials: SocialItemConfig[];
 }
 
 export interface ResolvedLink {
@@ -60,14 +51,6 @@ export interface ResolvedLink {
   icon: LinkIconName;
   title: string;
   subtitle?: string;
-}
-
-export interface ResolvedSocialLink {
-  id: string;
-  href: string;
-  isMailto: boolean;
-  icon: LinkIconName;
-  label: string;
 }
 
 export function isValidIconName(icon: string): icon is LinkIconName {
@@ -116,28 +99,6 @@ export function getPrimaryLinks(
       icon: isValidIconName(entry.icon) ? entry.icon : "link",
       title,
       subtitle,
-    });
-  }
-  return items;
-}
-
-export function getSocialLinks(
-  lang: Lang,
-  config: LinksConfig = rawConfig as LinksConfig,
-): ResolvedSocialLink[] {
-  const items: ResolvedSocialLink[] = [];
-  for (const entry of config.socials) {
-    if (entry.enabled === false) continue;
-    const href = safeHref(resolveLocalizedValue(entry.url, lang));
-    if (!href) continue;
-    const label = entry.label[lang]?.trim();
-    if (!label) continue;
-    items.push({
-      id: entry.id,
-      href,
-      isMailto: href.startsWith("mailto:"),
-      icon: isValidIconName(entry.icon) ? entry.icon : "link",
-      label,
     });
   }
   return items;

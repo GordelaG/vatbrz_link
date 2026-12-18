@@ -6,9 +6,9 @@ Página estática (SSG) de links oficiais da divisão brasileira da VATSIM, cons
 
 ## Como configurar os links
 
-Todos os botões principais e ícones sociais são gerenciados no arquivo [`links.config.json`](links.config.json) na raiz do repositório — basta editar esse arquivo (inclusive direto pelo editor do GitHub) e fazer commit na branch principal para publicar automaticamente.
+Todos os botões da página são gerenciados no arquivo [`links.config.json`](links.config.json) na raiz do repositório — basta editar esse arquivo (inclusive direto pelo editor do GitHub) e fazer commit na branch principal para publicar automaticamente.
 
-### Estrutura de um link principal (`links`)
+### Estrutura de um link (`links`)
 
 ```json
 {
@@ -38,10 +38,6 @@ Todos os botões principais e ícones sociais são gerenciados no arquivo [`link
 - **`icon`**: escolha entre `youtube`, `chat`, `discord`, `globe`, `facebook`, `mail`, `x`, `instagram`, `github`, `twitch`, `tiktok`, `whatsapp`, `telegram`, `radar`, `plane`, `calendar`, `book`, `headset`, `star` ou `link`.
 - **`enabled`**: defina como `false` para ocultar um link temporariamente sem removê-lo.
 - **`subtitle`**: opcional.
-
-### Ícones sociais (`socials`)
-
-Mesmo formato enxuto (`id`, `url`, `icon`, `enabled`, `label` em `pt-br` e `en`), exibidos como botões circulares abaixo dos links principais.
 
 ## Idiomas e detecção automática (Brasil vs. exterior)
 
