@@ -127,20 +127,20 @@
         "en": "Photos, highlights and events"
       }
     },
-    // {
-    //   "id": "x",
-    //   "url": "https://x.com/vatsimbrazil",
-    //   "icon": "x",
-    //   "enabled": true,
-    //   "title": {
-    //     "pt-br": "X VATSIM Brasil",
-    //     "en": "VATSIM Brazil on X"
-    //   },
-    //   "subtitle": {
-    //     "pt-br": "Atualizações e avisos rápidos",
-    //     "en": "Quick updates and notices"
-    //   }
-    // },
+    {
+      "id": "x",
+      "url": "https://x.com/vatsimbrazil",
+      "icon": "x",
+      "enabled": false,
+      "title": {
+        "pt-br": "X VATSIM Brasil",
+        "en": "VATSIM Brazil on X"
+      },
+      "subtitle": {
+        "pt-br": "Atualizações e avisos rápidos",
+        "en": "Quick updates and notices"
+      }
+    },
     {
       "id": "email",
       "url": "mailto:diretor@vatsim.com.br",
