@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "VATSIM Brasil — Links",
+    "description": "Links oficiais da VATBRZ, a divisão brasileira da VATSIM. Pilotos e controladores unidos para dar vida ao espaço aéreo brasileiro.",
+    "ogAlt": "VATSIM Brasil (VATBRZ)",
+    "notFoundTitle": "404 · Fora da rota | VATSIM Brasil",
+    "notFoundDescription": "Esta página não foi encontrada."
+  },
+  "hero": {
+    "logoAlt": "VATSIM Brasil (VATBRZ)",
+    "eyebrow": "BEM-VINDO À VATSIM BRASIL",
+    "titlePrefix": "O Brasil na sua",
+    "titleEmphasis": "frequência.",
+    "description": "Pilotos e controladores unidos para dar vida ao espaço aéreo brasileiro."
+  },
+  "nav": {
+    "linksAria": "Links da divisão",
+    "socialsAria": "Redes sociais e contato",
+    "switchLanguageLabel": "EN",
+    "switchLanguageAria": "Switch to English"
+  },
+  "footer": {
+    "division": "VATBRZ · Divisão Brasileira da VATSIM.",
+    "disclaimer": "Destinado exclusivamente à simulação de voo. Não utilizar para navegação aérea real."
+  },
+  "rootRedirect": {
+    "eyebrow": "VATBRZ · VATSIM BRASIL",
+    "title": "Escolha seu idioma",
+    "description": "Redirecionando automaticamente conforme sua localização. Se preferir, escolha um idioma abaixo.",
+    "languageLabel": "Português (Brasil)"
+  },
+  "notFound": {
+    "eyebrow": "404 · VATBRZ",
+    "title": "Fora da rota.",
+    "description": "Esta página não foi encontrada.",
+    "homeLabel": "Ir para os links (PT-BR)"
+  }
+}

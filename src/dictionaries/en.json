@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "VATSIM Brazil — Links",
+    "description": "Official links for VATBRZ, the Brazilian Division of VATSIM. Pilots and controllers united to bring Brazilian airspace to life.",
+    "ogAlt": "VATSIM Brazil (VATBRZ)",
+    "notFoundTitle": "404 · Off course | VATSIM Brazil",
+    "notFoundDescription": "This page could not be found."
+  },
+  "hero": {
+    "logoAlt": "VATSIM Brazil (VATBRZ)",
+    "eyebrow": "WELCOME TO VATSIM BRAZIL",
+    "titlePrefix": "Brazil on your",
+    "titleEmphasis": "frequency.",
+    "description": "Pilots and controllers united to bring Brazilian airspace to life."
+  },
+  "nav": {
+    "linksAria": "Division links",
+    "socialsAria": "Social media and contact",
+    "switchLanguageLabel": "PT",
+    "switchLanguageAria": "Mudar para português"
+  },
+  "footer": {
+    "division": "VATBRZ · Brazilian Division of VATSIM.",
+    "disclaimer": "Exclusively for flight simulation. Not for real-world navigation."
+  },
+  "rootRedirect": {
+    "eyebrow": "VATBRZ · VATSIM BRAZIL",
+    "title": "Choose your language",
+    "description": "Redirecting automatically based on your location. You can also select a language below.",
+    "languageLabel": "English"
+  },
+  "notFound": {
+    "eyebrow": "404 · VATBRZ",
+    "title": "Off course.",
+    "description": "This page could not be found.",
+    "homeLabel": "Go to links (EN)"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VATBRZ Links Configuration",
+  "description": "Configuração dos links principais e redes sociais exibidos na página VATBRZ Links.",
+  "type": "object",
+  "required": ["links", "socials"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "links": {
+      "type": "array",
+      "description": "Cartões de links exibidos na coluna principal, na ordem listada.",
+      "items": {
+        "type": "object",
+        "required": ["id", "url", "icon", "title"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Identificador único do link."
+          },
+          "url": {
+            "description": "URL única (https://, http:// ou mailto:) ou URLs separadas por idioma.",
+            "oneOf": [
+              { "type": "string", "minLength": 1 },
+              { "$ref": "#/$defs/localizedText" }
+            ]
+          },
+          "icon": {
+            "$ref": "#/$defs/iconName"
+          },
+          "featured": {
+            "type": "boolean",
+            "default": false,
+            "description": "Quando true, destaca o botão em verde VATBRZ (#0ddb6e)."
+          },
+          "enabled": {
+            "type": "boolean",
+            "default": true,
+            "description": "Defina como false para ocultar o link temporariamente sem apagá-lo."
+          },
+          "title": {
+            "$ref": "#/$defs/localizedText"
+          },
+          "subtitle": {
+            "$ref": "#/$defs/localizedText"
+          }
+        }
+      }
+    },
+    "socials": {
+      "type": "array",
+      "description": "Ícones circulares de redes sociais e contato exibidos abaixo dos links.",
+      "items": {
+        "type": "object",
+        "required": ["id", "url", "icon", "label"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "oneOf": [
+              { "type": "string", "minLength": 1 },
+              { "$ref": "#/$defs/localizedText" }
+            ]
+          },
+          "icon": {
+            "$ref": "#/$defs/iconName"
+          },
+          "enabled": {
+            "type": "boolean",
+            "default": true
+          },
+          "label": {
+            "$ref": "#/$defs/localizedText"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "localizedText": {
+      "type": "object",
+      "required": ["pt-br", "en"],
+      "additionalProperties": false,
+      "properties": {
+        "pt-br": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 }
+      }
+    },
+    "iconName": {
+      "type": "string",
+      "enum": [
+        "youtube",
+        "chat",
+        "discord",
+        "globe",
+        "facebook",
+        "mail",
+        "x",
+        "instagram",
+        "github",
+        "twitch",
+        "tiktok",
+        "whatsapp",
+        "telegram",
+        "radar",
+        "plane",
+        "calendar",
+        "book",
+        "headset",
+        "star",
+        "link"
+      ]
+    }
+  }
+}

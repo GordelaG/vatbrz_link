@@ -1,0 +1,97 @@
+{
+  "$schema": "./links.schema.json",
+  "links": [
+    {
+      "id": "youtube",
+      "url": "https://youtube.com/@VATSIMBrasil?sub_confirmation=1",
+      "icon": "youtube",
+      "featured": true,
+      "enabled": true,
+      "title": {
+        "pt-br": "YouTube VATSIM Brasil",
+        "en": "VATSIM Brazil YouTube"
+      },
+      "subtitle": {
+        "pt-br": "Vídeos e transmissões",
+        "en": "Videos and livestreams"
+      }
+    },
+    {
+      "id": "discord",
+      "url": "https://community.vatsim.net",
+      "icon": "chat",
+      "featured": false,
+      "enabled": true,
+      "title": {
+        "pt-br": "Discord VATSIM Brasil",
+        "en": "VATSIM Brazil Discord"
+      },
+      "subtitle": {
+        "pt-br": "Converse com a comunidade",
+        "en": "Chat with the community"
+      }
+    },
+    {
+      "id": "website",
+      "url": "https://vatsim.com.br",
+      "icon": "globe",
+      "featured": false,
+      "enabled": true,
+      "title": {
+        "pt-br": "Site VATSIM Brasil",
+        "en": "VATSIM Brazil Website"
+      },
+      "subtitle": {
+        "pt-br": "O portal da divisão",
+        "en": "The division portal"
+      }
+    },
+    {
+      "id": "facebook",
+      "url": "https://facebook.com/vatsimbrasil",
+      "icon": "facebook",
+      "featured": false,
+      "enabled": true,
+      "title": {
+        "pt-br": "Facebook VATSIM Brasil",
+        "en": "VATSIM Brazil Facebook"
+      },
+      "subtitle": {
+        "pt-br": "Novidades e avisos",
+        "en": "News and announcements"
+      }
+    }
+  ],
+  "socials": [
+    {
+      "id": "youtube",
+      "url": "https://youtube.com/@VATSIMBrasil",
+      "icon": "youtube",
+      "enabled": true,
+      "label": {
+        "pt-br": "YouTube",
+        "en": "YouTube"
+      }
+    },
+    {
+      "id": "email",
+      "url": "mailto:diretor@vatsim.com.br",
+      "icon": "mail",
+      "enabled": true,
+      "label": {
+        "pt-br": "E-mail",
+        "en": "Email"
+      }
+    },
+    {
+      "id": "x",
+      "url": "https://x.com/vatsimbrazil",
+      "icon": "x",
+      "enabled": true,
+      "label": {
+        "pt-br": "X",
+        "en": "X"
+      }
+    }
+  ]
+}
