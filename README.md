@@ -1,5 +1,7 @@
 # VATBRZ | Links
 
+![VATSIM Brasil — Links](public/assets/og-pt-br.png)
+
 Página estática (SSG) de links oficiais da divisão brasileira da VATSIM, construída no mesmo padrão do `vatbrz_web` para publicação automática no GitHub Pages.
 
 ## Como configurar os links

@@ -18,6 +18,7 @@ export async function generateMetadata({
   const { lang } = await params;
   const isEn = lang === "en";
   const dict = await getDictionary(lang);
+  const ogImage = assetPath(isEn ? "/assets/og-en.png" : "/assets/og-pt-br.png");
 
   return {
     metadataBase: new URL(SITE_ORIGIN),
@@ -37,12 +38,18 @@ export async function generateMetadata({
       description: dict.meta.description,
       images: [
         {
-          url: assetPath("/assets/home_hero.webp"),
-          width: 1920,
-          height: 1080,
+          url: ogImage,
+          width: 1200,
+          height: 630,
           alt: dict.meta.ogAlt,
         },
       ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: dict.meta.title,
+      description: dict.meta.description,
+      images: [ogImage],
     },
   };
 }
