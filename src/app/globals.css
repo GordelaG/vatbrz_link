@@ -82,10 +82,10 @@ a:hover {
 }
 
 .lang-toggle {
-  position: absolute;
+  position: fixed;
   top: 16px;
   right: 16px;
-  z-index: 2;
+  z-index: 20;
   display: inline-flex;
   align-items: center;
   justify-content: center;

@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import FlightBackdrop from "@/components/FlightBackdrop";
 import LinkIcon, { ArrowUpRightIcon } from "@/components/LinkIcon";
 import { getDictionary } from "@/getDictionary";
@@ -22,15 +21,16 @@ export default async function LinksPage({
     <div className="page-shell">
       <FlightBackdrop />
 
-      <Link
-        href={`/${otherLang}/`}
+      <a
+        href={assetPath(`/${otherLang}/`)}
+        hrefLang={otherLang === "pt-br" ? "pt-BR" : "en"}
         className="lang-toggle"
         aria-label={dict.nav.switchLanguageAria}
         title={dict.nav.switchLanguageAria}
       >
         <LinkIcon name="globe" size={16} />
         <span>{dict.nav.switchLanguageLabel}</span>
-      </Link>
+      </a>
 
       <main id="main-content" className="links-main">
         <Image
